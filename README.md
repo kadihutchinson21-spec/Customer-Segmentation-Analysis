@@ -158,3 +158,113 @@ Customer-Segmentation-Analysis/
 │       └── customer_segments.csv
 │
 └── README.md
+
+# Customer Segmentation Analysis
+
+**Python | Exploratory Data Analysis | RFM Analysis | K-Means Clustering**
+
+---
+
+## Project Overview
+
+This project analyzes the **Online Retail** dataset to understand customer purchasing behaviour and identify meaningful customer segments using data analysis and unsupervised machine learning.
+
+Customer purchasing behaviour was analyzed using three key RFM-style metrics:
+
+- **Recency** – how recently a customer made a purchase
+- **Frequency** – how often a customer made purchases
+- **Monetary Value** – how much a customer spent
+
+These metrics were used to group customers into distinct segments that can support targeted marketing, customer engagement, and sales strategies.
+
+---
+
+## Objective
+
+The main objective of this project is to use data analysis and machine learning to identify customer groups based on purchasing behaviour.
+
+The analysis includes:
+
+- Data cleaning and quality assessment
+- Exploratory data analysis
+- Customer-level aggregation
+- RFM feature creation
+- Feature scaling
+- K-Means clustering
+- Customer segment interpretation
+- Visualization and business insights
+
+---
+
+## Dataset
+
+The project uses the **Online Retail** dataset.
+
+The dataset contains retail transaction information including:
+
+- Invoice number
+- Stock code
+- Product description
+- Quantity
+- Invoice date
+- Unit price
+- Customer ID
+- Country
+
+The original dataset contains transaction-level records, which were transformed into customer-level data for segmentation.
+
+---
+
+## Data Cleaning
+
+Several data-quality checks and cleaning steps were performed before customer segmentation.
+
+The analysis checked for:
+
+- Missing values
+- Duplicate transactions
+- Cancelled transactions
+- Negative quantities
+- Zero or negative prices
+
+Cancelled transactions and invalid transaction records were removed where appropriate.
+
+After cleaning, the dataset contained:
+
+**392,692 transaction records.**
+
+---
+
+## Customer-Level Analysis
+
+Customer purchasing behaviour was summarized using RFM-style measures.
+
+### Recency
+
+Measures how recently each customer made a purchase.
+
+### Frequency
+
+Measures the number of purchases made by each customer.
+
+### Monetary Value
+
+Measures the total amount spent by each customer.
+
+Total spending was calculated using:
+
+```text
+Quantity × UnitPrice
+
+Customer-Segmentation-Analysis
+├── Data
+├── Images
+│   ├── average_spending_by_cluster.png
+│   ├── customer_segment_distribution.png
+│   ├── customer_segments.png
+│   └── elbow_method.png
+├── notebooks
+│   ├── Outputs
+│   │   └── customer_segments.csv
+│   └── customer_segmentation.ipynb
+└── README.md
